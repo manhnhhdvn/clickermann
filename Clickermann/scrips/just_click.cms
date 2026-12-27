@@ -1,0 +1,15 @@
+$click_delay = 300
+$click_count = 0
+
+WAIT(2)
+
+$click_x = $_xmouse
+$click_y = $_ymouse
+
+WHILE($click_count < 20)
+   LCLICK($click_x, $click_y)
+   WAITMS($click_delay)
+   INC($click_count, 1)
+END_CYC
+
+HALT
